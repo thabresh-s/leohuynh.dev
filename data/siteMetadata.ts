@@ -1,7 +1,7 @@
 export let siteMetadata = {
   title: "Leo's blog - Leo's coding journey",
-  author: 'Leo Huynh',
-  fullName: 'Tuan Anh Huynh',
+  author: 'Thabresh Syed',
+  fullName: 'Thabresh Syed',
   headerTitle: "Leo's blog - Leo's coding journey",
   footerTitle: "Leo's blog - Leo's coding journey",
   description:
